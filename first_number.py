@@ -2,7 +2,7 @@ import tkinter as tk
 from random import choices
 
 app = tk.Tk()
-app.title("پیداگر عدد اول")
+app.title("Prime Number Finder")
 app.geometry("800x650")
 app.configure(background="#11111f")
 
@@ -47,10 +47,10 @@ def app_section_main(event):
                             second_text.destroy()
                             first_button.destroy()
 
-                            third_text = tk.Label(app, text="این یک عدد اول است", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+                            third_text = tk.Label(app, text="This is a prime number", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                             third_text.pack(pady=(270, 10))
 
-                            second_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+                            second_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                             second_button.pack()
                             second_button.bind("<Button-1>", reset_the_first_app)
 
@@ -60,10 +60,10 @@ def app_section_main(event):
                             second_text.destroy()
                             first_button.destroy()
 
-                            third_text = tk.Label(app, text="این یک عدد مرکب است", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+                            third_text = tk.Label(app, text="This is a composite number", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                             third_text.pack(pady=(270, 10))
 
-                            second_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+                            second_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                             second_button.pack()
                             second_button.bind("<Button-1>", reset_the_first_app)
 
@@ -73,10 +73,10 @@ def app_section_main(event):
                         second_text.destroy()
                         first_button.destroy()
 
-                        third_text = tk.Label(app, text="این عدد را نمی توان تعیین کرد", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+                        third_text = tk.Label(app, text="This number cannot be classified", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                         third_text.pack(pady=(270, 10))
 
-                        second_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+                        second_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                         second_button.pack()
                         second_button.bind("<Button-1>", reset_the_first_app)
 
@@ -86,10 +86,10 @@ def app_section_main(event):
                         second_text.destroy()
                         first_button.destroy()
 
-                        third_text = tk.Label(app, text="این عدد نه مرکب است نه اول", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+                        third_text = tk.Label(app, text="This number is neither prime nor composite", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                         third_text.pack(pady=(270, 10))
 
-                        second_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+                        second_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                         second_button.pack()
                         second_button.bind("<Button-1>", reset_the_first_app)
 
@@ -99,24 +99,24 @@ def app_section_main(event):
                 second_text.destroy()
                 first_button.destroy()
 
-                third_text = tk.Label(app, text="نوشته ی شما معتبر نمی باشد", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+                third_text = tk.Label(app, text="Invalid input", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                 third_text.pack(pady=(270, 10))
 
-                second_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+                second_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                 second_button.pack()
                 second_button.bind("<Button-1>", reset_the_first_app)
 
         text1_for_app.destroy()
         text2_for_app.destroy()
 
-        first_text = tk.Label(app, text="عدد مورد نظرتان را بنویسید", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=('Arial', 40))
+        first_text = tk.Label(app, text="Enter a number", bg="#e5e1ff", fg="#151188", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
         first_text.pack(pady=(270,10))
 
-        second_text = tk.Entry(app, bd=3, fg="#333333", bg="#aaaaaa", font=('Arial', 40))
+        second_text = tk.Entry(app, bd=3, fg="#333333", bg="#aaaaaa", font=("Times New Roman", 40, "italic"))
         second_text.pack()
         second_text.bind("<Return>", first_app_formula)
 
-        first_button = tk.Label(app, text="خروج", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+        first_button = tk.Label(app, text="Exit", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
         first_button.pack()
         first_button.bind("<Button-1>", reset_error)
 
@@ -210,29 +210,29 @@ def app_section_main(event):
                         if d == '':
                             d = '__'
 
-                        third_text = tk.Label(app, text=f'اعداد اولی که با توان ۲ از عدد {second_text.get()} بزرگتر نیستند : {b}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        third_text.pack(pady=10, anchor="e")
+                        third_text = tk.Label(app, text=f'Prime numbers whose squares are not greater than {second_text.get()}: {b}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        third_text.pack(pady=10, anchor="w")
 
-                        fourth_text = tk.Label(app, text=f'شمارنده های عدد {second_text.get()} : {c}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        fourth_text.pack(pady=10, anchor="e")
+                        fourth_text = tk.Label(app, text=f'Divisors of {second_text.get()}: {c}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        fourth_text.pack(pady=10, anchor="w")
 
-                        fifth_text = tk.Label(app, text=f'اعداد مشترک بین اعداد اولی که با توان ۲ از عدد {second_text.get()} بزرگتر نیستند و شمارنده های عدد {second_text.get()} هستند : {d}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        fifth_text.pack(pady=10, anchor="e")
+                        fifth_text = tk.Label(app, text=f'Common values among the prime numbers whose squares are not greater than {second_text.get()} and the divisors of {second_text.get()}: {d}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        fifth_text.pack(pady=10, anchor="w")
 
-                        sixth_text = tk.Label(app,text=f'تعداد شمارنده های عدد {second_text.get()} : {len(n)}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        sixth_text.pack(pady=10, anchor="e")
+                        sixth_text = tk.Label(app,text=f'Number of divisors of {second_text.get()}: {len(n)}', bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        sixth_text.pack(pady=10, anchor="w")
 
                         if len(n) == 2:
 
-                            seventh_text = tk.Label(app, text="این یک عدد اول است", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+                            seventh_text = tk.Label(app, text="This is a prime number", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                             seventh_text.pack(pady=(120, 10))
 
                         else:
 
-                            seventh_text = tk.Label(app, text="این یک عدد مرکب است", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+                            seventh_text = tk.Label(app, text="This is a composite number", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                             seventh_text.pack(pady=(120, 10))
 
-                        second_button = tk.Label(app, text="خروج", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+                        second_button = tk.Label(app, text="Exit", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                         second_button.pack()
                         second_button.bind("<Button-1>", reset_the_second_app)
 
@@ -246,10 +246,10 @@ def app_section_main(event):
                         second_text.destroy()
                         first_button.destroy()
 
-                        third_text = tk.Label(app, text="این عدد را نمی توان تعیین کرد", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+                        third_text = tk.Label(app, text="This number cannot be classified", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                         third_text.pack(pady=(270, 10))
 
-                        second_button = tk.Label(app, text="خروج", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+                        second_button = tk.Label(app, text="Exit", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                         second_button.pack()
                         second_button.bind("<Button-1>", reset_error)
 
@@ -259,22 +259,22 @@ def app_section_main(event):
                         second_text.destroy()
                         first_button.destroy()
 
-                        third_text = tk.Label(app, text="اعداد اولی که با توان ۲ از عدد ۱ بزرگتر نیستند : ــ", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        third_text.pack(pady=10, anchor="e")
+                        third_text = tk.Label(app, text="Prime numbers whose squares are not greater than 1: —", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        third_text.pack(pady=10, anchor="w")
 
-                        fourth_text = tk.Label(app, text="شمارنده های عدد ۱ : ۱", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        fourth_text.pack(pady=10, anchor="e")
+                        fourth_text = tk.Label(app, text="Divisors of 1: 1", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        fourth_text.pack(pady=10, anchor="w")
 
-                        fifth_text = tk.Label(app, text="اعداد مشترک بین اعداد اول با توان ۲ از عدد ۱ کوچک تر اند و شمارنده های عدد ۱ : ــ", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        fifth_text.pack(pady=10, anchor="e")
+                        fifth_text = tk.Label(app, text="Common values between prime numbers whose squares are not greater than 1 and the divisors of 1: —", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        fifth_text.pack(pady=10, anchor="w")
 
-                        sixth_text = tk.Label(app, text="تعداد شمارنده های عدد ۱ : ۱", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 18))
-                        sixth_text.pack(pady=10, anchor="e")
+                        sixth_text = tk.Label(app, text="Number of divisors of 1: 1", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 18, "italic"))
+                        sixth_text.pack(pady=10, anchor="w")
 
-                        seventh_text = tk.Label(app, text="این عدد نه مرکب است نه اول", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+                        seventh_text = tk.Label(app, text="This number is neither prime nor composite", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                         seventh_text.pack(pady=(120, 10))
 
-                        second_button = tk.Label(app, text="خروج", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+                        second_button = tk.Label(app, text="Exit", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                         second_button.pack()
                         second_button.bind("<Button-1>", reset_the_second_app)
 
@@ -284,32 +284,32 @@ def app_section_main(event):
                 second_text.destroy()
                 first_button.destroy()
 
-                third_text = tk.Label(app, text="نوشته ی شما معتبر نمی باشد", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+                third_text = tk.Label(app, text="Invalid input", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
                 third_text.pack(pady=(270, 10))
 
-                second_button = tk.Label(app, text="خروج", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+                second_button = tk.Label(app, text="Exit", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
                 second_button.pack()
                 second_button.bind("<Button-1>", reset_error)
 
         text1_for_app.destroy()
         text2_for_app.destroy()
 
-        first_text = tk.Label(app, text="عدد مورد نظرتان را بنویسید", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=('Arial', 40))
+        first_text = tk.Label(app, text="Enter a number", bg="#ffe1e5", fg="#881115", bd=5, relief="sunken", font=("Times New Roman", 40, "italic"))
         first_text.pack(pady=(270, 10))
 
-        second_text = tk.Entry(app, bd=3, fg="#333333", bg="#aaaaaa", font=('Arial', 40))
+        second_text = tk.Entry(app, bd=3, fg="#333333", bg="#aaaaaa", font=("Times New Roman", 40, "italic"))
         second_text.pack()
         second_text.bind("<Return>", second_app_formula)
 
-        first_button = tk.Label(app, text="خروج", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+        first_button = tk.Label(app, text="Exit", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
         first_button.pack()
         first_button.bind("<Button-1>", exit_the_second_app)
 
-    text1_for_app = tk.Label(app, text="جواب سریع", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=('Arial', 40))
+    text1_for_app = tk.Label(app, text="Quick Answer", bg="#e5e1ff", fg="#151188", bd=5, relief="raised", font=("Times New Roman", 40, ("italic")))
     text1_for_app.pack(pady=(250, 30))
     text1_for_app.bind("<Button-1>", first_app)
 
-    text2_for_app = tk.Label(app, text="جواب با تجزیه", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=('Arial', 40))
+    text2_for_app = tk.Label(app, text="Mathematical Explanation", bg="#ffe1e5", fg="#881115", bd=5, relief="raised", font=("Times New Roman", 40, "italic"))
     text2_for_app.pack()
     text2_for_app.bind("<Button-1>", second_app)
 
@@ -398,7 +398,6 @@ def animation_app(event):
 
             elif x == 3:
                 twenty_eighth_move()
-
             elif x == 4:
                 thirty_first_move()
 
@@ -798,7 +797,6 @@ def animation_app(event):
             animation.move(second_text_mobile, 0, 1)
 
             app.after(4, twenty_first_move)
-
         else:
 
             animation.coords(first_shape_mobile, 500, 55, 550, 105)
@@ -1198,7 +1196,6 @@ def animation_app(event):
 
             elif x == 4:
                 twentieth_ninth_move()
-
             elif x == 5:
                 twelfth_move()
 
